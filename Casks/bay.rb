@@ -1,6 +1,6 @@
 cask "bay" do
-  version "0.1.21"
-  sha256 "80846959dbdcc75e560fc6862c99a8c4c5f9b8175b2086a008129f11702fc191"
+  version "0.1.22"
+  sha256 "c8704f05bca64bef21d067d8145379c6b5ee16a2143fc31ff6ba5a4b2e298be3"
 
   url "https://github.com/qiqiangvae/Bay/releases/download/v#{version}/Bay_#{version}_universal.dmg"
   name "Bay"
